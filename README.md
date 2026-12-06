@@ -21,3 +21,11 @@ Lisää joystickin tai yhden ylimääräisen painonapin toimintaan vielä seuraa
 **Osio5:**
 
 Käyttäjän tekemät muutokset ylä- ja alarajaksi säilyvät vaikka laitteesta käytetään virrat pois. Kun laite uudelleen käynnistyy kun USB-johto tai muu virtalähde kytketään, laite osaa hakea tallennetut arvot valitsemastasti tallennuspaikasta.
+
+
+## Tehtävän palautukset
+
+1. **src**-kansioon toteuttamasi lähdekoodi, eli **.ino**-tiedosto ja mikäli teit enemmän koodia ylimääräisiin **.cpp** ja *.h" -tiedostoihin, palauta myös ne sinne
+  - Lue kansiosta löytyvä README.md, löydät sieltä lisätietoja
+2. **schematics**-kansioon Fritzingillä tai muulla sovelluksella toteutettu kytkentäkaavio ja valokuva lopullisesta kytkennästä
+  - Lue kansiosta löytyvä README.md, löydät sieltä lisätietoja

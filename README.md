@@ -1,0 +1,23 @@
+# Osaamisen näyttö: Ohjelmistokehittäjänä toimiminen sulautettujen järjestelmien parissa
+
+Toteuta ESP32-mikrokontrollerilla alla kuvatun kaltainen "valvontajärjestelmä" esim. kasvihuoneeseen tai muuhun tilaan jonka lämpötilan tulisi pysyä tiettyjen raja-arvojen välissä. 
+
+**Osio1:**
+
+DHT22(tai muu vastaava lämpötila- ja ilmankosteusanturi) mittaa ympäröivää lämpötilaa ja ilmankosteutta. Kun ympäristö saavuttaa tietyn rajalämpötilan (esim. 30 astetta celsiusta), ESP32 ohjaa servomoottorin "auki"-asentoon. Kun taas lämpötila palaa takaisin alle määritellyn raja-arvon(esim. 25 astetta celsiusta), servomoottori ohjataan takaisin kiinni.
+
+**Osio2:**
+
+Lisää kytkentään LCD-näyttö(tai halutessasi OLED-näyttö). Näytössä tulee tulostua ensimmäiselle riville jatkuvasti teksti "Kasvihuonevalvonta". Toiselle riville tulostuu mitattu lämpötila, ja kun lämpötila saavuttaa osiossa 1 saavutetun ylä- tai alarajan, tulostaa se 5 sekunnin ajan esim. "HÄLYTYS" tai "Hälytys ohi" jonka jälkeen kakkosriville tulostuu mitattu lämpötila.
+
+**Osio3:**
+
+Lisää kytkentään joko Joystick-ohjain tai esim. 2-3 painonappia. Kun painonappeja painetaan "ylös" tai "alas" (tai Joystickia ohjataan ylös/alas), muuttuu aiemmin määritelty lämpötilan yläraja-arvo. Eli jos laitteen käynnistyessä yläraja on 30C, niin yksi painallus ylöspäin kasvattaa arvoa aina yhdellä. Sama toiminta Joystickin kanssa. Mieti molempien kanssa kuitenkin sitä, kuinka nopeasti luku muuttuu suuremmaksi/pienemmäksi jos nappia pidetään pitkään pohjassa tai joystick osoittaa ylöspäin pitkään. Kun raja-arvoa muutetaan, se tulostuu LCD-näytölle esim. näin "MAX: 33C" esim. 1 sekunnin ajan.
+
+**Osio4:**
+
+Lisää joystickin tai yhden ylimääräisen painonapin toimintaan vielä seuraava: Kun nappia tai joystickin painiketta painetaan, vaihtaa se muutettavaksi raja-arvoksi alarajan tai ylärajan. Tällä mahdollistat että käyttäjä voi muuttaa molempia raja-arvoja. Kun alarajaa muutetaan, tulostuu näytölle esim. "MIN: 22C". 
+
+**Osio5:**
+
+Käyttäjän tekemät muutokset ylä- ja alarajaksi säilyvät vaikka laitteesta käytetään virrat pois. Kun laite uudelleen käynnistyy kun USB-johto tai muu virtalähde kytketään, laite osaa hakea tallennetut arvot valitsemastasti tallennuspaikasta.

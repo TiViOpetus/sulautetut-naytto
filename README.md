@@ -24,7 +24,7 @@ Lisää joystickin tai yhden ylimääräisen painonapin toimintaan vielä seuraa
 
 ### Osio5:
 
-Käyttäjän tekemät muutokset ylä- ja alarajaksi säilyvät vaikka laitteesta käytetään virrat pois. Kun laite uudelleen käynnistyy kun USB-johto tai muu virtalähde kytketään, laite osaa hakea tallennetut arvot valitsemastasti tallennuspaikasta.
+Käyttäjän tekemät muutokset ylä- ja alarajaksi säilyvät vaikka laitteesta käytetään virrat pois. Kun laite uudelleen käynnistyy kun USB-johto tai muu virtalähde kytketään, laite osaa hakea tallennetut arvot valitsemastasti tallennuspaikasta. 
 
 
 ## Tehtävän palautukset

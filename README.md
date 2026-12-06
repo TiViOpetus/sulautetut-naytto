@@ -2,6 +2,10 @@
 
 Toteuta ESP32-mikrokontrollerilla alla kuvatun kaltainen "valvontajärjestelmä" esim. kasvihuoneeseen tai muuhun tilaan jonka lämpötilan tulisi pysyä tiettyjen raja-arvojen välissä. 
 
+Toteuta projektistasi kytkentäkaavio (Fritzing, Wokwi tai muu sopiva työkalu). Toteuta järjestelmälle toimiva koodi ja toteuta todellinen kytkentä. Testaa järjestelmä ja ota lopuksi valokuva valmiista ja toimivasta kytkennästä. 
+
+Alta löytyvät eri osiot määrittelevät millaista minimiarvosanaa lähdet tavoittelemaan. Arviointi ei kuitenkaan tule puhtaasti pelkkien toteutettujen osioiden perusteella, vaan voit saada esimerkiksi koodissa tehdyistä soveltavista ratkaisuista myös ns. lisäpisteitä, vaikka joku toinen osio olisikin jäänyt puolitiehen.
+
 ### Osio1:
 
 DHT22(tai muu vastaava lämpötila- ja ilmankosteusanturi) mittaa ympäröivää lämpötilaa ja ilmankosteutta. Kun ympäristö saavuttaa tietyn rajalämpötilan (esim. 30 astetta celsiusta), ESP32 ohjaa servomoottorin "auki"-asentoon. Kun taas lämpötila palaa takaisin alle määritellyn raja-arvon(esim. 25 astetta celsiusta), servomoottori ohjataan takaisin kiinni.

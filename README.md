@@ -4,7 +4,7 @@ Toteuta ESP32-mikrokontrollerilla alla kuvatun kaltainen "valvontajärjestelmä"
 
 Toteuta projektistasi kytkentäkaavio (Fritzing, Wokwi tai muu sopiva työkalu). Toteuta järjestelmälle toimiva koodi ja toteuta todellinen kytkentä. Testaa järjestelmä ja ota lopuksi valokuva valmiista ja toimivasta kytkennästä. 
 
-Alta löytyvät eri osiot määrittelevät millaista minimiarvosanaa lähdet tavoittelemaan. Arviointi ei kuitenkaan tule puhtaasti pelkkien toteutettujen osioiden perusteella, vaan voit saada esimerkiksi koodissa tehdyistä soveltavista ratkaisuista myös ns. lisäpisteitä, vaikka joku toinen osio olisikin jäänyt puolitiehen.
+Alta löytyvät eri osiot summautuvat myös arvioinnissa, eli mitä enemmän osioita saat onnistuneesti tehtyä, sitä todennäköisemmin saavutat korkeamman arvosanan. Arviointi ei kuitenkaan tule puhtaasti pelkkien toteutettujen osioiden perusteella, vaan voit saada esimerkiksi koodissa tehdyistä soveltavista ratkaisuista myös ns. lisäpisteitä, vaikka joku toinen osio olisikin jäänyt puolitiehen. Vastaavasti viimeistelty kytkentäkaavio ja kytkentä on arvokkaampi arvioinnin näkökulmasta kuin nopeasti tehty vedos joka toimii, mutta on esim. epäselkeä. Kokonaisarviointi tietysti tehdään ePerusteissa määriteltyjen arviointikriteerien perusteella: https://eperusteet.opintopolku.fi/#/fi/ammatillinenperustutkinto/9816282/tutkinnonosat/9816235 
 
 ### Osio1:
 

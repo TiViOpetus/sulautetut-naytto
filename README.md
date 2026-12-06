@@ -33,3 +33,8 @@ Käyttäjän tekemät muutokset ylä- ja alarajaksi säilyvät vaikka laitteesta
   - Lue kansiosta löytyvä README.md, löydät sieltä lisätietoja
 2. **schematics**-kansioon Fritzingillä tai muulla sovelluksella toteutettu kytkentäkaavio ja valokuva lopullisesta kytkennästä
   - Lue kansiosta löytyvä README.md, löydät sieltä lisätietoja
+
+
+# HUOM: MEGATÄRKEÄ
+
+## Kun olet saanut näyttötyön valmiiksi ja palautettua Githubiin, kerro siitä opettajalle ja varmistakaa vielä yhdessä että Githubin **Settings-Collaborators** -näkymästä löytyy kutsu opettajan tilille. Tämän jälkeen lähetä Teams-viestinä linkki opettajalle omaan repoosi vielä kertaalleen.

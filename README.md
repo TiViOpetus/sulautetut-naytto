@@ -1,6 +1,6 @@
 # Osaamisen näyttö: Ohjelmistokehittäjänä toimiminen sulautettujen järjestelmien parissa
 
-Toteuta ESP32-mikrokontrollerilla alla kuvatun kaltainen "valvontajärjestelmä" esim. kasvihuoneeseen tai muuhun tilaan jonka lämpötilan tulisi pysyä tiettyjen raja-arvojen välissä. 
+Toteuta ESP32-mikrokontrollerilla alla kuvatun kaltainen "valvontajärjestelmä" esim. kasvihuoneeseen tai muuhun tilaan jonka lämpötilan tulisi pysyä tiettyjen raja-arvojen välissä. Voit siis ajatella servomoottorin liikkeen olevan esim. kasvihuoneen ikkunan avaava tai sulkeva liike.
 
 Toteuta projektistasi kytkentäkaavio (Fritzing, Wokwi tai muu sopiva työkalu). Toteuta järjestelmälle toimiva koodi ja toteuta todellinen kytkentä. Testaa järjestelmä ja ota lopuksi valokuva valmiista ja toimivasta kytkennästä. 
 

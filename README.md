@@ -2,6 +2,13 @@
 
 Toteuta ESP32-mikrokontrollerilla alla kuvatun kaltainen "valvontajärjestelmä" esim. kasvihuoneeseen tai muuhun tilaan jonka lämpötilan tulisi pysyä tiettyjen raja-arvojen välissä. Voit siis ajatella servomoottorin liikkeen olevan esim. kasvihuoneen ikkunan avaava tai sulkeva liike.
 
+Tarvitset näyttöä varten:
+ESP32
+Koekytkentälevy
+Servomoottori
+DHT11/DHT22 lämpötila- ja kosteusanturi
+16x2 LCD Näyttö (i2c-väyläinen)
+
 Toteuta projektistasi kytkentäkaavio (Fritzing, Wokwi tai muu sopiva työkalu). Toteuta järjestelmälle toimiva koodi ja toteuta todellinen kytkentä. Testaa järjestelmä ja ota lopuksi valokuva valmiista ja toimivasta kytkennästä. 
 
 Alta löytyvät eri osiot summautuvat myös arvioinnissa, eli mitä enemmän osioita saat onnistuneesti tehtyä, sitä todennäköisemmin saavutat korkeamman arvosanan. Arviointi ei kuitenkaan tule puhtaasti pelkkien toteutettujen osioiden perusteella, vaan voit saada esimerkiksi koodissa tehdyistä soveltavista ratkaisuista myös ns. lisäpisteitä, vaikka joku toinen osio olisikin jäänyt puolitiehen. Vastaavasti viimeistelty kytkentäkaavio ja kytkentä on arvokkaampi arvioinnin näkökulmasta kuin nopeasti tehty vedos joka toimii, mutta on esim. epäselkeä. Kokonaisarviointi tietysti tehdään ePerusteissa määriteltyjen arviointikriteerien perusteella: https://eperusteet.opintopolku.fi/#/fi/ammatillinenperustutkinto/9816282/tutkinnonosat/9816235 

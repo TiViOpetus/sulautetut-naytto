@@ -3,11 +3,11 @@
 Toteuta ESP32-mikrokontrollerilla alla kuvatun kaltainen "valvontajärjestelmä" esim. kasvihuoneeseen tai muuhun tilaan jonka lämpötilan tulisi pysyä tiettyjen raja-arvojen välissä. Voit siis ajatella servomoottorin liikkeen olevan esim. kasvihuoneen ikkunan avaava tai sulkeva liike.
 
 Tarvitset näyttöä varten:
-ESP32
-Koekytkentälevy
-Servomoottori
-DHT11/DHT22 lämpötila- ja kosteusanturi
-16x2 LCD Näyttö (i2c-väyläinen)
+- ESP32
+- Koekytkentälevy
+- Servomoottori
+- DHT11/DHT22 lämpötila- ja kosteusanturi
+- 16x2 LCD Näyttö (i2c-väyläinen)
 
 Toteuta projektistasi kytkentäkaavio (Fritzing, Wokwi tai muu sopiva työkalu). Toteuta järjestelmälle toimiva koodi ja toteuta todellinen kytkentä. Testaa järjestelmä ja ota lopuksi valokuva valmiista ja toimivasta kytkennästä. 
 
